@@ -1,6 +1,6 @@
 # MuBalance · A self-balancing cow
 
-[Português](README.pt-BR.md) · [Firmware notes](technical.md) · [Arduino sketch](MuBalance/MuBalance.ino)
+[Firmware notes](technical.md) · [Arduino sketch](MuBalance/MuBalance.ino)
 
 Our professors in the Mechatronic Systems and Robotics track challenged us to build a robot that could balance on two wheels. We gave ours horns, ears and the name MuBalance.
 
